@@ -15,7 +15,14 @@ Power-ups rotate automatically. Blizzard freezes hazards for 5 seconds. Armor ab
 Open Assets/Scenes/IceMelt.unity with Unity 6000.7.0f1. The previews use desktop renders of the shared game code.
 Builds/Android/IceMelt-debug.apk is the native Android debug version. Its Canvas renderer and the Unity renderer share the simulation and drawing commands from Assets/Scripts/IceWorld.cs. Preview images are desktop renders of these commands.
 
-To rebuild the native version, run python Sync.py then Build.ps1 inside Builds/Android/NativeSource. The build uses JDK 17 and E:\AndroidSDK with API 36. Keep out/debug.keystore locally for debug updates. Distribute only the APK.
+To rebuild the native version, run python Sync.py then Build.ps1 inside Builds/Android/NativeSource. The build uses JDK 17 and E:\AndroidSDK with API 36. Keep out/debug.keystore locally for debug updates.
 
 For a Unity build install matching Android Build Support and its dependencies, switch to Android in Build Profiles, then choose Ice Melt > Build Android Debug APK. Unity may sign with a different debug key, which prevents installing over the native version.
 
+## License
+
+The original game code, build scripts, artwork, and audio in this project are licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). This includes the Unity game scripts and the native Android port.
+
+Unity, its packages, and other third-party components retain their own licenses.
+
+The game comes without warranty, to the extent permitted by law. When sharing a build, include the license and make the corresponding source available under section 6 of the GPL. Keep private signing keys out of source distributions.
